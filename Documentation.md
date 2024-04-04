@@ -1,6 +1,6 @@
 # Documentation
 ## START
-`START` is used to mark the beginning of the code (optional). If you have a `START`, you will also need a STOP, otherwise returns a No_STOP_Error.
+`START` is used to mark the beginning of the code (optional). If you have a `START`, you will also need a [`STOP`](https://github.com/BossBoss2011/Tonpy/wiki/Documentation#stop), otherwise returns a No_STOP_Error.
 ## Display()
 Works just like `print()`, but not with as many arguments.
 Aliases: `display()`, `show()`.
@@ -38,7 +38,7 @@ Aliases: `clear_screen()`, `clear()`, `cls()`.
 Stops the program from closing by constantly waiting `60` seconds (can not be changed). Using this will keep the program running even after the code finished running until the `X` button is pressed.
 Aliases: `main_loop()`, `loop()`, `mainloop()`, `main()`, `m_loop()`.
 ## STOP
-Marks the stop of the code. Any code past it will not be ran. Needs to be paired with a START, otherwise returns an error.
+Marks the stop of the code. Any code past it will not be ran. Needs to be paired with a [`START`](https://github.com/BossBoss2011/Tonpy/wiki/Documentation#start), otherwise returns an error.
 ## Other aliases
 `int`: `nr`, `number`, `integer`
 `str`: `text`, `txt`, `string`
